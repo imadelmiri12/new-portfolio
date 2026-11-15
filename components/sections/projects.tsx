@@ -100,18 +100,18 @@ export function Projects() {
     <section
       id="projects"
       className="py-24 sm:py-36 relative overflow-hidden"
-      style={{ background: 'linear-gradient(180deg, #0a0e16 0%, #05070c 100%)', fontFamily: "'DM Sans', sans-serif" }}
+      style={{ background: 'linear-gradient(180deg, #EADFCD 0%, #F2E8DA 100%)', fontFamily: "var(--font-dm-sans), sans-serif" }}
     >
-      <div className="absolute top-0 left-0 right-0 h-px" style={{ background: 'linear-gradient(90deg, transparent, rgba(45,212,191,0.3), transparent)' }} />
+      <div className="absolute top-0 left-0 right-0 h-px" style={{ background: 'linear-gradient(90deg, transparent, rgba(110,170,240,0.45), transparent)' }} />
 
       <div className="mx-auto max-w-7xl px-6 lg:px-12 relative z-10">
         <Reveal>
           <div className="mb-20">
             <div className="flex items-center gap-4 mb-5">
-              <div className="h-px w-10" style={{ background: '#2dd4bf' }} />
-              <span className="text-xs font-semibold uppercase tracking-[0.35em]" style={{ color: '#2dd4bf' }}>Portfolio</span>
+              <div className="h-px w-10" style={{ background: '#8EC5FF' }} />
+              <span className="text-xs font-semibold uppercase tracking-[0.35em]" style={{ color: '#2A6BB8' }}>Portfolio</span>
             </div>
-            <h2 className="font-bold text-white" style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)', letterSpacing: '-0.02em', fontFamily: "'Cormorant Garamond', Georgia, serif" }}>
+            <h2 className="font-bold text-[#3B2418]" style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)', letterSpacing: '-0.02em', fontFamily: "var(--font-fraunces), Georgia, serif" }}>
               Featured Projects
             </h2>
           </div>
@@ -123,15 +123,15 @@ export function Projects() {
               <div
                 className="group relative flex flex-col overflow-hidden transition-[border-color,box-shadow] duration-300"
                 style={{
-                  background: 'rgba(255,255,255,0.03)',
-                  border: '1px solid rgba(255,255,255,0.07)',
+                  background: 'rgba(255,255,255,0.55)',
+                  border: '1px solid rgba(59,36,24,0.14)',
                   borderRadius: '12px',
                   transformStyle: 'preserve-3d',
                   willChange: 'transform',
                 }}
                 onMouseEnter={e => {
-                  e.currentTarget.style.borderColor = 'rgba(45,212,191,0.3)'
-                  e.currentTarget.style.boxShadow = '0 20px 40px rgba(0,0,0,0.3)'
+                  e.currentTarget.style.borderColor = 'rgba(42,107,184,0.36)'
+                  e.currentTarget.style.boxShadow = '0 20px 40px rgba(59,36,24,0.165)'
                   e.currentTarget.style.transition = 'border-color 0.3s, box-shadow 0.3s'
                 }}
                 onMouseMove={e => {
@@ -143,14 +143,14 @@ export function Projects() {
                   card.style.transform = `perspective(900px) rotateX(${(-py * 6).toFixed(2)}deg) rotateY(${(px * 6).toFixed(2)}deg) translateY(-4px) scale(1.01)`
                 }}
                 onMouseLeave={e => {
-                  e.currentTarget.style.borderColor = 'rgba(255,255,255,0.07)'
+                  e.currentTarget.style.borderColor = 'rgba(59,36,24,0.14)'
                   e.currentTarget.style.boxShadow = 'none'
                   e.currentTarget.style.transition = 'transform 0.4s ease, border-color 0.3s, box-shadow 0.3s'
                   e.currentTarget.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg) translateY(0) scale(1)'
                 }}
               >
                 {/* Image */}
-                <div className="relative w-full overflow-hidden" style={{ height: '200px', background: '#0a0e16' }}>
+                <div className="relative w-full overflow-hidden" style={{ height: '200px', background: '#EADFCD' }}>
                   {image ? (
                     <Image
                       src={image}
@@ -161,25 +161,25 @@ export function Projects() {
                     />
                   ) : (
                     <div className="w-full h-full flex items-center justify-center">
-                      <div className="text-6xl font-bold" style={{ color: 'rgba(45,212,191,0.1)', fontFamily: "'Cormorant Garamond', serif" }}>
+                      <div className="text-6xl font-bold" style={{ color: 'rgba(110,170,240,0.15)', fontFamily: "var(--font-fraunces), Georgia, serif" }}>
                         {index}
                       </div>
                     </div>
                   )}
 
-                  <div className="absolute inset-0" style={{ background: 'linear-gradient(to top, rgba(5,7,12,0.8) 0%, transparent 60%)' }} />
+                  <div className="absolute inset-0" style={{ background: 'linear-gradient(to top, rgba(242,232,218,0.8) 0%, transparent 60%)' }} />
 
                   {live && (
                     <div
                       className="absolute top-3 right-3 flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold"
-                      style={{ background: 'rgba(0,0,0,0.7)', border: '1px solid rgba(74,222,128,0.5)', color: '#4ade80', backdropFilter: 'blur(8px)' }}
+                      style={{ background: 'rgba(59,36,24,0.385)', border: '1px solid rgba(46,139,87,0.5)', color: '#2E8B57', backdropFilter: 'blur(8px)' }}
                     >
-                      <span className="pulse-soft" style={{ width: 6, height: 6, borderRadius: '50%', background: '#4ade80', display: 'inline-block' }} />
+                      <span className="pulse-soft" style={{ width: 6, height: 6, borderRadius: '50%', background: '#2E8B57', display: 'inline-block' }} />
                       Live
                     </div>
                   )}
 
-                  <div className="absolute bottom-3 left-4 text-xs font-bold uppercase tracking-widest" style={{ color: 'rgba(45,212,191,0.65)' }}>
+                  <div className="absolute bottom-3 left-4 text-xs font-bold uppercase tracking-widest" style={{ color: 'rgba(110,170,240,0.975)' }}>
                     {index}
                   </div>
                 </div>
@@ -187,30 +187,30 @@ export function Projects() {
                 {/* Content */}
                 <div className="flex flex-col flex-1 p-6">
                   <h3
-                    className="font-bold text-white mb-3 group-hover:text-[#5eead4] transition-colors duration-300"
-                    style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: '1.25rem', letterSpacing: '-0.01em' }}
+                    className="font-bold text-[#3B2418] mb-3 group-hover:text-[#5BA3F0] transition-colors duration-300"
+                    style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontSize: '1.25rem', letterSpacing: '-0.01em' }}
                   >
                     {title}
                   </h3>
 
-                  <p className="text-sm leading-relaxed mb-5 flex-1" style={{ color: '#6b7fa3', lineHeight: 1.75 }}>
+                  <p className="text-sm leading-relaxed mb-5 flex-1" style={{ color: '#86685A', lineHeight: 1.75 }}>
                     {description}
                   </p>
 
                   <div className="flex flex-wrap gap-2 mb-4">
                     {tags.map(tag => (
-                      <span key={tag} className="text-xs font-medium" style={{ color: '#2dd4bf' }}>
+                      <span key={tag} className="text-xs font-medium" style={{ color: '#2A6BB8' }}>
                         {tag}
                       </span>
                     ))}
                   </div>
 
-                  <div className="flex flex-wrap gap-2 pt-4" style={{ borderTop: '1px solid rgba(255,255,255,0.06)' }}>
+                  <div className="flex flex-wrap gap-2 pt-4" style={{ borderTop: '1px solid rgba(59,36,24,0.14)' }}>
                     {technologies.map(tech => (
                       <span
                         key={tech}
                         className="text-xs px-2.5 py-1"
-                        style={{ color: '#8a9bb5', border: '1px solid rgba(255,255,255,0.08)', background: 'rgba(255,255,255,0.02)', borderRadius: '4px' }}
+                        style={{ color: '#6E5242', border: '1px solid rgba(59,36,24,0.14)', background: 'rgba(255,255,255,0.55)', borderRadius: '4px' }}
                       >
                         {tech}
                       </span>
@@ -221,8 +221,8 @@ export function Projects() {
                         target="_blank"
                         rel="noopener noreferrer"
                         className="ml-auto text-xs px-3 py-1 font-semibold transition-all duration-200"
-                        style={{ color: '#2dd4bf', border: '1px solid rgba(45,212,191,0.3)', borderRadius: '4px' }}
-                        onMouseEnter={e => { e.currentTarget.style.background = 'rgba(45,212,191,0.1)' }}
+                        style={{ color: '#2A6BB8', border: '1px solid rgba(42,107,184,0.36)', borderRadius: '4px' }}
+                        onMouseEnter={e => { e.currentTarget.style.background = 'rgba(110,170,240,0.15)' }}
                         onMouseLeave={e => { e.currentTarget.style.background = 'transparent' }}
                       >
                         View →
@@ -236,7 +236,7 @@ export function Projects() {
         </div>
       </div>
 
-      <div className="absolute bottom-0 left-0 right-0 h-px" style={{ background: 'linear-gradient(90deg, transparent, rgba(45,212,191,0.15), transparent)' }} />
+      <div className="absolute bottom-0 left-0 right-0 h-px" style={{ background: 'linear-gradient(90deg, transparent, rgba(110,170,240,0.225), transparent)' }} />
     </section>
   )
 }

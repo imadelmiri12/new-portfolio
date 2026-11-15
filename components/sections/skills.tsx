@@ -12,11 +12,11 @@ import { FaNetworkWired, FaJava, FaChartBar } from 'react-icons/fa'
 const techs = [
   { icon: <SiPython size={40} />, name: 'Python', color: '#3776AB' },
   { icon: <SiReact size={40} />, name: 'React', color: '#61DAFB' },
-  { icon: <SiNextdotjs size={40} />, name: 'Next.js', color: '#ffffff' },
+  { icon: <SiNextdotjs size={40} />, name: 'Next.js', color: '#3B2418' },
   { icon: <SiAngular size={40} />, name: 'Angular', color: '#DD0031' },
   { icon: <SiTypescript size={40} />, name: 'TypeScript', color: '#3178C6' },
   { icon: <SiTailwindcss size={40} />, name: 'Tailwind CSS', color: '#06B6D4' },
-  { icon: <SiFlask size={40} />, name: 'Flask', color: '#ffffff' },
+  { icon: <SiFlask size={40} />, name: 'Flask', color: '#3B2418' },
   { icon: <SiSpringboot size={40} />, name: 'Spring Boot', color: '#6DB33F' },
   { icon: <SiPhp size={40} />, name: 'PHP', color: '#777BB4' },
   { icon: <FaJava size={40} />, name: 'Java', color: '#ED8B00' },
@@ -27,7 +27,7 @@ const techs = [
   { icon: <SiPandas size={40} />, name: 'Pandas', color: '#6B5B95' },
   { icon: <SiNumpy size={40} />, name: 'NumPy', color: '#4DABCF' },
   { icon: <FaChartBar size={40} />, name: 'Power BI', color: '#F2C811' },
-  { icon: <SiApachekafka size={40} />, name: 'Kafka', color: '#ffffff' },
+  { icon: <SiApachekafka size={40} />, name: 'Kafka', color: '#3B2418' },
   { icon: <SiApachespark size={40} />, name: 'Spark', color: '#E25A1C' },
   { icon: <SiApachehadoop size={40} />, name: 'Hadoop', color: '#66CCFF' },
   { icon: <SiMysql size={40} />, name: 'MySQL', color: '#4479A1' },
@@ -44,21 +44,21 @@ export function Skills() {
     <section
       id="skills"
       className="py-24 sm:py-36 relative overflow-hidden"
-      style={{ background: 'linear-gradient(180deg, #0a0e16 0%, #05070c 100%)', fontFamily: "'DM Sans', sans-serif" }}
+      style={{ background: 'linear-gradient(180deg, #EADFCD 0%, #F2E8DA 100%)', fontFamily: "var(--font-dm-sans), sans-serif" }}
     >
-      <div className="absolute top-0 left-0 right-0 h-px" style={{ background: 'linear-gradient(90deg, transparent, rgba(45,212,191,0.3), transparent)' }} />
+      <div className="absolute top-0 left-0 right-0 h-px" style={{ background: 'linear-gradient(90deg, transparent, rgba(110,170,240,0.45), transparent)' }} />
 
       <div className="mx-auto max-w-7xl px-6 lg:px-12 relative z-10">
         <Reveal>
           <div className="mb-12">
             <div className="flex items-center gap-4 mb-5">
-              <div className="h-px w-10" style={{ background: '#2dd4bf' }} />
-              <span className="text-xs font-semibold uppercase tracking-[0.35em]" style={{ color: '#2dd4bf' }}>Expertise</span>
+              <div className="h-px w-10" style={{ background: '#8EC5FF' }} />
+              <span className="text-xs font-semibold uppercase tracking-[0.35em]" style={{ color: '#2A6BB8' }}>Expertise</span>
             </div>
-            <h2 className="font-bold text-white mb-4" style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)', letterSpacing: '-0.02em', fontFamily: "'Cormorant Garamond', Georgia, serif" }}>
+            <h2 className="font-bold text-[#3B2418] mb-4" style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)', letterSpacing: '-0.02em', fontFamily: "var(--font-fraunces), Georgia, serif" }}>
               Technologies
             </h2>
-            <p className="text-base max-w-xl" style={{ color: '#6b7fa3', lineHeight: 1.8 }}>
+            <p className="text-base max-w-xl" style={{ color: '#86685A', lineHeight: 1.8 }}>
               {"I've worked with a wide range of technologies across different domains."}
             </p>
           </div>
@@ -69,7 +69,7 @@ export function Skills() {
             <Reveal key={name} variant="scale" delay={Math.min(i, 12) * 30}>
               <div
                 className="flex flex-col items-center justify-center gap-3 p-5 transition-all duration-300 group cursor-default"
-                style={{ background: 'rgba(255,255,255,0.02)', border: '1px solid rgba(255,255,255,0.06)', aspectRatio: '1' }}
+                style={{ background: 'rgba(255,255,255,0.55)', border: '1px solid rgba(59,36,24,0.14)', aspectRatio: '1' }}
                 onMouseEnter={e => {
                   e.currentTarget.style.borderColor = `${color}60`
                   e.currentTarget.style.background = `${color}10`
@@ -77,8 +77,8 @@ export function Skills() {
                   e.currentTarget.style.boxShadow = `0 8px 24px ${color}20`
                 }}
                 onMouseLeave={e => {
-                  e.currentTarget.style.borderColor = 'rgba(255,255,255,0.06)'
-                  e.currentTarget.style.background = 'rgba(255,255,255,0.02)'
+                  e.currentTarget.style.borderColor = 'rgba(59,36,24,0.14)'
+                  e.currentTarget.style.background = 'rgba(255,255,255,0.55)'
                   e.currentTarget.style.transform = 'translateY(0)'
                   e.currentTarget.style.boxShadow = 'none'
                 }}
@@ -86,7 +86,7 @@ export function Skills() {
                 <div style={{ color }} className="transition-transform duration-300 group-hover:scale-110">
                   {icon}
                 </div>
-                <span className="text-xs font-medium text-center leading-tight" style={{ color: '#8a9bb5' }}>
+                <span className="text-xs font-medium text-center leading-tight" style={{ color: '#6E5242' }}>
                   {name}
                 </span>
               </div>
@@ -95,7 +95,7 @@ export function Skills() {
         </div>
       </div>
 
-      <div className="absolute bottom-0 left-0 right-0 h-px" style={{ background: 'linear-gradient(90deg, transparent, rgba(45,212,191,0.15), transparent)' }} />
+      <div className="absolute bottom-0 left-0 right-0 h-px" style={{ background: 'linear-gradient(90deg, transparent, rgba(110,170,240,0.225), transparent)' }} />
     </section>
   )
 }

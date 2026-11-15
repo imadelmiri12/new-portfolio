@@ -14,7 +14,7 @@ export function Experience() {
         'Built a project combining LLMs and a Bayesian network to detect opportunities and risks from market and competitive-intelligence data. Full-stack application (Angular + FastAPI): network construction, LLM-driven discovery of consistency rules (automatically validated against real data), and surfacing of the factors explaining an identified risk or opportunity.',
       highlights: ['LLM + Bayesian Network', 'Angular + FastAPI', 'Rule Discovery', 'Market Analysis', 'Ollama'],
       image: '',
-      color: '#2dd4bf',
+      color: '#2A6BB8',
     },
     {
       type: 'Internship',
@@ -26,7 +26,7 @@ export function Experience() {
         'Developed a comprehensive incident management web application for TangerMED port with Angular, Java Spring Boot, and MySQL. Implemented role-based access control, incident workflows, and dynamic dashboards.',
       highlights: ['Angular Frontend', 'Spring Boot Backend', 'MySQL Database', 'Role-Based Access', 'Dynamic Dashboards', 'TANGERMED'],
       image: '/experience/2025_06_16_10_13_IMG_4150.jpg',
-      color: '#818cf8',
+      color: '#9A6238',
     },
     {
       type: 'Award',
@@ -38,7 +38,7 @@ export function Experience() {
         'Built a FinTech application for financial management of Moroccan SMEs within 48 hours. Designed and developed a full-stack solution from scratch under competition pressure. Secured 2nd place out of 10 competing teams.',
       highlights: ['2nd / 10 Teams', 'FinTech App', '48h Build', 'React + Spring Boot', 'Budget Management'],
       image: '/experience/2025_01_19_20_23_IMG_1882.jpg',
-      color: '#2dd4bf',
+      color: '#2A6BB8',
     },
   ]
 
@@ -46,24 +46,24 @@ export function Experience() {
     <section
       id="experience"
       className="relative overflow-hidden py-24 sm:py-36"
-      style={{ background: 'linear-gradient(180deg, #05070c 0%, #0a0e16 100%)', fontFamily: "'DM Sans', sans-serif" }}
+      style={{ background: 'linear-gradient(180deg, #F2E8DA 0%, #EADFCD 100%)', fontFamily: "var(--font-dm-sans), sans-serif" }}
     >
-      <div className="absolute left-0 right-0 top-0 h-px" style={{ background: 'linear-gradient(90deg, transparent, rgba(45,212,191,0.3), transparent)' }} />
+      <div className="absolute left-0 right-0 top-0 h-px" style={{ background: 'linear-gradient(90deg, transparent, rgba(110,170,240,0.45), transparent)' }} />
 
       <div
         className="pulse-ghost absolute left-1/2 top-24 h-72 w-72 rounded-full blur-3xl"
-        style={{ background: 'rgba(129,140,248,0.08)', transform: 'translateX(-50%)' }}
+        style={{ background: 'rgba(154,98,56,0.08)', transform: 'translateX(-50%)' }}
       />
-      <div className="glow-beam glow-beam-drift-up bottom-20 right-10 h-80 w-80 rounded-full" style={{ background: 'rgba(45,212,191,0.06)' }} />
+      <div className="glow-beam glow-beam-drift-up bottom-20 right-10 h-80 w-80 rounded-full" style={{ background: 'rgba(110,170,240,0.09)' }} />
 
       <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-12">
         <Reveal>
           <div className="mb-20">
             <div className="mb-5 flex items-center gap-4">
-              <div className="h-px w-10" style={{ background: '#2dd4bf' }} />
-              <span className="text-xs font-semibold uppercase tracking-[0.35em]" style={{ color: '#2dd4bf' }}>Journey</span>
+              <div className="h-px w-10" style={{ background: '#8EC5FF' }} />
+              <span className="text-xs font-semibold uppercase tracking-[0.35em]" style={{ color: '#2A6BB8' }}>Journey</span>
             </div>
-            <h2 className="font-bold text-white" style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)', letterSpacing: '-0.02em', fontFamily: "'Cormorant Garamond', Georgia, serif" }}>
+            <h2 className="font-bold text-[#3B2418]" style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)', letterSpacing: '-0.02em', fontFamily: "var(--font-fraunces), Georgia, serif" }}>
               Experience
             </h2>
           </div>
@@ -75,18 +75,18 @@ export function Experience() {
               <div
                 className="lift-hover group relative grid overflow-hidden lg:grid-cols-2 hover:-translate-y-2"
                 style={{
-                  border: '1px solid rgba(255,255,255,0.07)',
+                  border: '1px solid rgba(59,36,24,0.14)',
                   borderRadius: '22px',
                   minHeight: '520px',
-                  background: 'linear-gradient(135deg, rgba(255,255,255,0.045), rgba(255,255,255,0.015))',
-                  boxShadow: '0 30px 80px rgba(0,0,0,0.3)',
+                  background: 'linear-gradient(135deg, rgba(255,255,255,0.55), rgba(255,255,255,0.55))',
+                  boxShadow: '0 30px 80px rgba(59,36,24,0.165)',
                 }}
               >
                 {/* Image side */}
-                <div className={`relative min-h-[520px] overflow-hidden bg-[#05070c] ${i % 2 === 1 ? 'lg:order-2' : ''}`}>
+                <div className={`relative min-h-[520px] overflow-hidden bg-[#F2E8DA] ${i % 2 === 1 ? 'lg:order-2' : ''}`}>
                   <div
                     className="pulse-soft absolute inset-0"
-                    style={{ background: `radial-gradient(circle at 50% 45%, ${color}20 0%, rgba(5,7,12,0) 55%)` }}
+                    style={{ background: `radial-gradient(circle at 50% 45%, ${color}20 0%, rgba(242,232,218,0) 55%)` }}
                   />
 
                   {image ? (
@@ -98,7 +98,7 @@ export function Experience() {
                       className="z-10 object-contain object-center transition-transform duration-500 group-hover:scale-105"
                     />
                   ) : (
-                    <div className="absolute inset-0 z-10 flex items-center justify-center text-7xl font-bold" style={{ color: `${color}30`, fontFamily: "'Cormorant Garamond', Georgia, serif" }}>
+                    <div className="absolute inset-0 z-10 flex items-center justify-center text-7xl font-bold" style={{ color: `${color}30`, fontFamily: "var(--font-fraunces), Georgia, serif" }}>
                       {organization}
                     </div>
                   )}
@@ -110,8 +110,8 @@ export function Experience() {
                     style={{
                       background:
                         i % 2 === 1
-                          ? 'linear-gradient(270deg, rgba(5,7,12,0.42) 0%, rgba(5,7,12,0.05) 55%, transparent 100%)'
-                          : 'linear-gradient(90deg, rgba(5,7,12,0.42) 0%, rgba(5,7,12,0.05) 55%, transparent 100%)',
+                          ? 'linear-gradient(270deg, rgba(242,232,218,0.42) 0%, rgba(242,232,218,0.05) 55%, transparent 100%)'
+                          : 'linear-gradient(90deg, rgba(242,232,218,0.42) 0%, rgba(242,232,218,0.05) 55%, transparent 100%)',
                     }}
                   />
 
@@ -126,7 +126,7 @@ export function Experience() {
                 {/* Content side */}
                 <div
                   className={`relative z-10 flex flex-col justify-center p-10 ${i % 2 === 1 ? 'lg:order-1' : ''}`}
-                  style={{ background: 'rgba(255,255,255,0.02)' }}
+                  style={{ background: 'rgba(255,255,255,0.55)' }}
                 >
                   <div className="mb-4 flex flex-wrap items-center gap-3">
                     <span
@@ -135,19 +135,19 @@ export function Experience() {
                     >
                       {date}
                     </span>
-                    <span className="text-xs" style={{ color: '#3a4a5e' }}>{location}</span>
+                    <span className="text-xs" style={{ color: '#A08B7C' }}>{location}</span>
                   </div>
 
                   <h3
-                    className="mb-2 font-bold text-white transition-transform duration-300 hover:translate-x-1.5"
-                    style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: '1.75rem', letterSpacing: '-0.02em', lineHeight: 1.2 }}
+                    className="mb-2 font-bold text-[#3B2418] transition-transform duration-300 hover:translate-x-1.5"
+                    style={{ fontFamily: "var(--font-fraunces), Georgia, serif", fontSize: '1.75rem', letterSpacing: '-0.02em', lineHeight: 1.2 }}
                   >
                     {title}
                   </h3>
 
                   <p className="mb-5 text-sm font-semibold" style={{ color }}>{organization}</p>
 
-                  <p className="mb-8 text-sm leading-relaxed" style={{ color: '#6b7fa3', lineHeight: 1.85 }}>
+                  <p className="mb-8 text-sm leading-relaxed" style={{ color: '#86685A', lineHeight: 1.85 }}>
                     {description}
                   </p>
 
@@ -173,7 +173,7 @@ export function Experience() {
         <Reveal>
           <div
             className="mt-20 grid grid-cols-3"
-            style={{ borderTop: '1px solid rgba(255,255,255,0.06)', borderBottom: '1px solid rgba(255,255,255,0.06)' }}
+            style={{ borderTop: '1px solid rgba(59,36,24,0.14)', borderBottom: '1px solid rgba(59,36,24,0.14)' }}
           >
             {[
               { value: '6+', label: 'Major Projects' },
@@ -183,19 +183,19 @@ export function Experience() {
               <div
                 key={label}
                 className="lift-hover py-10 text-center hover:-translate-y-1.5"
-                style={{ borderRight: i < 2 ? '1px solid rgba(255,255,255,0.06)' : 'none' }}
+                style={{ borderRight: i < 2 ? '1px solid rgba(59,36,24,0.14)' : 'none' }}
               >
-                <div className="mb-2 text-4xl font-bold" style={{ color: '#2dd4bf', fontFamily: "'Cormorant Garamond', serif" }}>
+                <div className="mb-2 text-4xl font-bold" style={{ color: '#2A6BB8', fontFamily: "var(--font-fraunces), Georgia, serif" }}>
                   {value}
                 </div>
-                <p className="text-xs uppercase tracking-widest" style={{ color: '#3a4a5e' }}>{label}</p>
+                <p className="text-xs uppercase tracking-widest" style={{ color: '#A08B7C' }}>{label}</p>
               </div>
             ))}
           </div>
         </Reveal>
       </div>
 
-      <div className="absolute bottom-0 left-0 right-0 h-px" style={{ background: 'linear-gradient(90deg, transparent, rgba(45,212,191,0.15), transparent)' }} />
+      <div className="absolute bottom-0 left-0 right-0 h-px" style={{ background: 'linear-gradient(90deg, transparent, rgba(110,170,240,0.225), transparent)' }} />
     </section>
   )
 }

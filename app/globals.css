@@ -5,89 +5,76 @@
 
 :root {
   /* ================================
-     DEEP INK + TEAL / INDIGO DUOTONE
-     Replaces the old gold/blue palette site-wide.
+     WARM CREAM + BROWN + BABY BLUE
   ================================ */
-
-  --background: oklch(0.07 0.01 250);
-  --foreground: oklch(0.93 0.01 240);
-
-  --card: oklch(0.12 0.015 250);
-  --card-foreground: oklch(0.93 0.01 240);
-
-  --popover: oklch(0.12 0.015 250);
-  --popover-foreground: oklch(0.93 0.01 240);
-
-  --primary: oklch(0.8 0.14 190);
-  --primary-foreground: oklch(0.08 0.01 250);
-
-  --secondary: oklch(0.72 0.15 275);
-  --secondary-foreground: oklch(0.08 0.01 250);
-
-  --muted: oklch(0.2 0.01 250);
-  --muted-foreground: oklch(0.58 0.02 250);
-
-  --accent: oklch(0.68 0.15 200);
-  --accent-foreground: oklch(0.08 0.01 250);
-
+  --background: #F2E8DA;
+  --foreground: #3B2418;
+  --card: #FBF6EE;
+  --card-foreground: #3B2418;
+  --popover: #FBF6EE;
+  --popover-foreground: #3B2418;
+  --primary: #8EC5FF;
+  --primary-foreground: #3B2418;
+  --secondary: #EADFCD;
+  --secondary-foreground: #3B2418;
+  --muted: #EADFCD;
+  --muted-foreground: #7A5C4B;
+  --accent: #8EC5FF;
+  --accent-foreground: #3B2418;
   --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.93 0.01 240);
-
-  --border: oklch(0.24 0.015 250);
-  --input: oklch(0.17 0.015 250);
-  --ring: oklch(0.8 0.14 190);
-
-  --chart-1: oklch(0.8 0.14 190);
-  --chart-2: oklch(0.72 0.15 275);
-  --chart-3: oklch(0.65 0.13 220);
-  --chart-4: oklch(0.55 0.1 250);
-  --chart-5: oklch(0.45 0.08 260);
-
-  --radius: 0.625rem;
-
-  --sidebar: oklch(0.09 0.01 250);
-  --sidebar-foreground: oklch(0.93 0.01 240);
-  --sidebar-primary: oklch(0.8 0.14 190);
-  --sidebar-primary-foreground: oklch(0.08 0.01 250);
-  --sidebar-accent: oklch(0.18 0.015 250);
-  --sidebar-accent-foreground: oklch(0.8 0.14 190);
-  --sidebar-border: oklch(0.24 0.015 250);
-  --sidebar-ring: oklch(0.8 0.14 190);
+  --destructive-foreground: #FBF6EE;
+  --border: rgba(59, 36, 24, 0.14);
+  --input: rgba(59, 36, 24, 0.14);
+  --ring: #8EC5FF;
+  --chart-1: #8EC5FF;
+  --chart-2: #9A6238;
+  --chart-3: #2A6BB8;
+  --chart-4: #C97B63;
+  --chart-5: #3B2418;
+  --radius: 1rem;
+  --sidebar: #EADFCD;
+  --sidebar-foreground: #3B2418;
+  --sidebar-primary: #8EC5FF;
+  --sidebar-primary-foreground: #3B2418;
+  --sidebar-accent: #F2E8DA;
+  --sidebar-accent-foreground: #3B2418;
+  --sidebar-border: rgba(59, 36, 24, 0.14);
+  --sidebar-ring: #8EC5FF;
 }
 
 .dark {
-  --background: oklch(0.07 0.01 250);
-  --foreground: oklch(0.93 0.01 240);
-  --card: oklch(0.12 0.015 250);
-  --card-foreground: oklch(0.93 0.01 240);
-  --popover: oklch(0.12 0.015 250);
-  --popover-foreground: oklch(0.93 0.01 240);
-  --primary: oklch(0.8 0.14 190);
-  --primary-foreground: oklch(0.08 0.01 250);
-  --secondary: oklch(0.72 0.15 275);
-  --secondary-foreground: oklch(0.08 0.01 250);
-  --muted: oklch(0.2 0.01 250);
-  --muted-foreground: oklch(0.58 0.02 250);
-  --accent: oklch(0.68 0.15 200);
-  --accent-foreground: oklch(0.08 0.01 250);
-  --destructive: oklch(0.396 0.141 25.723);
-  --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.24 0.015 250);
-  --input: oklch(0.17 0.015 250);
-  --ring: oklch(0.8 0.14 190);
-  --chart-1: oklch(0.8 0.14 190);
-  --chart-2: oklch(0.72 0.15 275);
-  --chart-3: oklch(0.65 0.13 220);
-  --chart-4: oklch(0.55 0.1 250);
-  --chart-5: oklch(0.45 0.08 260);
-  --sidebar: oklch(0.09 0.01 250);
-  --sidebar-foreground: oklch(0.93 0.01 240);
-  --sidebar-primary: oklch(0.8 0.14 190);
-  --sidebar-primary-foreground: oklch(0.08 0.01 250);
-  --sidebar-accent: oklch(0.18 0.015 250);
-  --sidebar-accent-foreground: oklch(0.8 0.14 190);
-  --sidebar-border: oklch(0.24 0.015 250);
-  --sidebar-ring: oklch(0.8 0.14 190);
+  --background: #F2E8DA;
+  --foreground: #3B2418;
+  --card: #FBF6EE;
+  --card-foreground: #3B2418;
+  --popover: #FBF6EE;
+  --popover-foreground: #3B2418;
+  --primary: #8EC5FF;
+  --primary-foreground: #3B2418;
+  --secondary: #EADFCD;
+  --secondary-foreground: #3B2418;
+  --muted: #EADFCD;
+  --muted-foreground: #7A5C4B;
+  --accent: #8EC5FF;
+  --accent-foreground: #3B2418;
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: #FBF6EE;
+  --border: rgba(59, 36, 24, 0.14);
+  --input: rgba(59, 36, 24, 0.14);
+  --ring: #8EC5FF;
+  --chart-1: #8EC5FF;
+  --chart-2: #9A6238;
+  --chart-3: #2A6BB8;
+  --chart-4: #C97B63;
+  --chart-5: #3B2418;
+  --sidebar: #EADFCD;
+  --sidebar-foreground: #3B2418;
+  --sidebar-primary: #8EC5FF;
+  --sidebar-primary-foreground: #3B2418;
+  --sidebar-accent: #F2E8DA;
+  --sidebar-accent-foreground: #3B2418;
+  --sidebar-border: rgba(59, 36, 24, 0.14);
+  --sidebar-ring: #8EC5FF;
 }
 
 @theme inline {
@@ -152,10 +139,10 @@
   .animate-fade-in { animation: fadeIn 0.6s ease-out; }
 
   .bg-gradient-dark {
-    background: linear-gradient(135deg, #05070c 0%, #0a0e16 50%, #070a11 100%);
+    background: linear-gradient(135deg, #F2E8DA 0%, #EADFCD 50%, #F2E8DA 100%);
   }
   .bg-gradient-vibrant {
-    background: linear-gradient(135deg, #2dd4bf 0%, #14b8a6 100%);
+    background: linear-gradient(135deg, #8EC5FF 0%, #6FB0F5 100%);
   }
 }
 
@@ -242,7 +229,7 @@
    ========================================================================== */
 
 .bg-aurora {
-  background: linear-gradient(180deg, #05070c 0%, #080b13 45%, #070a11 100%);
+  background: linear-gradient(180deg, #F2E8DA 0%, #F2E8DA 45%, #F2E8DA 100%);
 }
 
 .aurora-blob {
@@ -261,21 +248,21 @@
 .aurora-blob-1 {
   top: -12%;
   left: -12%;
-  background: radial-gradient(circle, rgba(45, 212, 191, 0.5), transparent 70%);
+  background: radial-gradient(circle, rgba(110,170,240,0.75), transparent 70%);
   animation: auroraDrift1 26s ease-in-out infinite;
 }
 
 .aurora-blob-2 {
   top: 4%;
   right: -18%;
-  background: radial-gradient(circle, rgba(129, 140, 248, 0.48), transparent 70%);
+  background: radial-gradient(circle, rgba(154,98,56,0.48), transparent 70%);
   animation: auroraDrift2 32s ease-in-out infinite;
 }
 
 .aurora-blob-3 {
   bottom: -18%;
   left: 22%;
-  background: radial-gradient(circle, rgba(244, 114, 182, 0.3), transparent 70%);
+  background: radial-gradient(circle, rgba(201,123,99,0.3), transparent 70%);
   animation: auroraDrift3 30s ease-in-out infinite;
 }
 
@@ -296,16 +283,16 @@
   position: absolute;
   inset: 0;
   background-image:
-    radial-gradient(1.6px 1.6px at 12% 22%, rgba(226, 232, 240, 0.85), transparent 60%),
-    radial-gradient(1.2px 1.2px at 28% 65%, rgba(45, 212, 191, 0.8), transparent 60%),
-    radial-gradient(1.6px 1.6px at 42% 12%, rgba(129, 140, 248, 0.75), transparent 60%),
-    radial-gradient(1.2px 1.2px at 58% 78%, rgba(226, 232, 240, 0.7), transparent 60%),
-    radial-gradient(1.6px 1.6px at 71% 35%, rgba(45, 212, 191, 0.7), transparent 60%),
-    radial-gradient(1.2px 1.2px at 84% 58%, rgba(244, 114, 182, 0.6), transparent 60%),
-    radial-gradient(1.6px 1.6px at 92% 15%, rgba(226, 232, 240, 0.6), transparent 60%),
-    radial-gradient(1.2px 1.2px at 8% 88%, rgba(129, 140, 248, 0.6), transparent 60%),
-    radial-gradient(1.6px 1.6px at 65% 92%, rgba(45, 212, 191, 0.6), transparent 60%),
-    radial-gradient(1.2px 1.2px at 35% 42%, rgba(226, 232, 240, 0.55), transparent 60%);
+    radial-gradient(1.6px 1.6px at 12% 22%, rgba(59,36,24,0.51), transparent 60%),
+    radial-gradient(1.2px 1.2px at 28% 65%, rgba(110,170,240,1), transparent 60%),
+    radial-gradient(1.6px 1.6px at 42% 12%, rgba(154,98,56,0.75), transparent 60%),
+    radial-gradient(1.2px 1.2px at 58% 78%, rgba(59,36,24,0.42), transparent 60%),
+    radial-gradient(1.6px 1.6px at 71% 35%, rgba(110,170,240,1), transparent 60%),
+    radial-gradient(1.2px 1.2px at 84% 58%, rgba(201,123,99,0.6), transparent 60%),
+    radial-gradient(1.6px 1.6px at 92% 15%, rgba(59,36,24,0.36), transparent 60%),
+    radial-gradient(1.2px 1.2px at 8% 88%, rgba(154,98,56,0.6), transparent 60%),
+    radial-gradient(1.6px 1.6px at 65% 92%, rgba(110,170,240,0.9), transparent 60%),
+    radial-gradient(1.2px 1.2px at 35% 42%, rgba(59,36,24,0.33), transparent 60%);
   animation: starsTwinkle 6s ease-in-out infinite;
 }
 
@@ -317,15 +304,15 @@
 .aurora-spotlight {
   position: absolute;
   inset: 0;
-  background: radial-gradient(460px circle at var(--spot-x, 50%) var(--spot-y, 35%), rgba(45, 212, 191, 0.1), transparent 70%);
+  background: radial-gradient(460px circle at var(--spot-x, 50%) var(--spot-y, 35%), rgba(110,170,240,0.15), transparent 70%);
 }
 
 .aurora-vignette {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(120% 90% at 50% 0%, transparent 45%, rgba(5, 7, 12, 0.5) 100%),
-    linear-gradient(rgba(5, 7, 12, 0) 0%, rgba(5, 7, 12, 0.25) 100%);
+    radial-gradient(120% 90% at 50% 0%, transparent 45%, rgba(242,232,218,0.5) 100%),
+    linear-gradient(rgba(242,232,218,0) 0%, rgba(242,232,218,0.25) 100%);
 }
 
 @media (max-width: 767px) {
@@ -344,8 +331,8 @@
   position: absolute;
   inset: -72px;
   background-image:
-    linear-gradient(rgba(45, 212, 191, 0.55) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(45, 212, 191, 0.55) 1px, transparent 1px);
+    linear-gradient(rgba(110,170,240,0.825) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(110,170,240,0.825) 1px, transparent 1px);
   background-size: 72px 72px;
   animation: gridDrift 22s linear infinite;
 }
@@ -421,16 +408,16 @@
   position: absolute;
   inset: 0;
   background-image:
-    radial-gradient(1.4px 1.4px at 6% 35%, rgba(45, 212, 191, 0.75), transparent 60%),
-    radial-gradient(1.2px 1.2px at 16% 65%, rgba(129, 140, 248, 0.65), transparent 60%),
-    radial-gradient(1.4px 1.4px at 27% 25%, rgba(226, 232, 240, 0.6), transparent 60%),
-    radial-gradient(1.2px 1.2px at 38% 72%, rgba(45, 212, 191, 0.6), transparent 60%),
-    radial-gradient(1.4px 1.4px at 49% 40%, rgba(129, 140, 248, 0.55), transparent 60%),
-    radial-gradient(1.2px 1.2px at 60% 68%, rgba(226, 232, 240, 0.55), transparent 60%),
-    radial-gradient(1.4px 1.4px at 71% 30%, rgba(45, 212, 191, 0.55), transparent 60%),
-    radial-gradient(1.2px 1.2px at 82% 60%, rgba(129, 140, 248, 0.5), transparent 60%),
-    radial-gradient(1.4px 1.4px at 91% 38%, rgba(226, 232, 240, 0.5), transparent 60%),
-    radial-gradient(1.2px 1.2px at 96% 70%, rgba(45, 212, 191, 0.45), transparent 60%);
+    radial-gradient(1.4px 1.4px at 6% 35%, rgba(110,170,240,1), transparent 60%),
+    radial-gradient(1.2px 1.2px at 16% 65%, rgba(154,98,56,0.65), transparent 60%),
+    radial-gradient(1.4px 1.4px at 27% 25%, rgba(59,36,24,0.36), transparent 60%),
+    radial-gradient(1.2px 1.2px at 38% 72%, rgba(110,170,240,0.9), transparent 60%),
+    radial-gradient(1.4px 1.4px at 49% 40%, rgba(154,98,56,0.55), transparent 60%),
+    radial-gradient(1.2px 1.2px at 60% 68%, rgba(59,36,24,0.33), transparent 60%),
+    radial-gradient(1.4px 1.4px at 71% 30%, rgba(110,170,240,0.825), transparent 60%),
+    radial-gradient(1.2px 1.2px at 82% 60%, rgba(154,98,56,0.5), transparent 60%),
+    radial-gradient(1.4px 1.4px at 91% 38%, rgba(59,36,24,0.3), transparent 60%),
+    radial-gradient(1.2px 1.2px at 96% 70%, rgba(110,170,240,0.675), transparent 60%);
   animation: starsTwinkle 3.4s ease-in-out infinite;
 }
 

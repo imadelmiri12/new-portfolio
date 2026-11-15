@@ -60,37 +60,37 @@ export function Navigation() {
       className="sticky top-0 z-50 overflow-hidden animate-fade-in"
       style={{
         background: isScrolled
-          ? 'radial-gradient(circle at 12% 10%, rgba(45,212,191,0.12), transparent 32%), radial-gradient(circle at 82% 20%, rgba(129,140,248,0.11), transparent 38%), linear-gradient(135deg, rgba(5,7,12,0.9), rgba(8,11,19,0.82))'
-          : 'radial-gradient(circle at 12% 10%, rgba(45,212,191,0.1), transparent 32%), radial-gradient(circle at 82% 20%, rgba(129,140,248,0.1), transparent 38%), linear-gradient(135deg, rgba(5,7,12,0.7), rgba(10,14,22,0.58))',
+          ? 'radial-gradient(circle at 12% 10%, rgba(110,170,240,0.18), transparent 32%), radial-gradient(circle at 82% 20%, rgba(154,98,56,0.11), transparent 38%), linear-gradient(135deg, rgba(242,232,218,0.9), rgba(242,232,218,0.82))'
+          : 'radial-gradient(circle at 12% 10%, rgba(110,170,240,0.15), transparent 32%), radial-gradient(circle at 82% 20%, rgba(154,98,56,0.1), transparent 38%), linear-gradient(135deg, rgba(242,232,218,0.7), rgba(234,223,205,0.6))',
         backdropFilter: 'blur(14px) saturate(130%)',
         WebkitBackdropFilter: 'blur(14px) saturate(130%)',
-        borderBottom: isScrolled ? '1px solid rgba(45,212,191,0.24)' : '1px solid rgba(45,212,191,0.09)',
-        boxShadow: isScrolled ? '0 18px 70px rgba(0,0,0,0.34)' : '0 0 0 rgba(0,0,0,0)',
-        fontFamily: "'DM Sans', sans-serif",
+        borderBottom: isScrolled ? '1px solid rgba(42,107,184,0.288)' : '1px solid rgba(110,170,240,0.135)',
+        boxShadow: isScrolled ? '0 18px 70px rgba(59,36,24,0.187)' : '0 0 0 rgba(59,36,24,0)',
+        fontFamily: "var(--font-dm-sans), sans-serif",
         transition: 'background 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease',
       }}
     >
       {/* decorative layers — all pure CSS, no per-frame JS */}
       <div className="nav-stars pointer-events-none absolute inset-0 overflow-hidden opacity-70" />
-      <div className="spin-slow pointer-events-none absolute -right-20 -top-24 h-56 w-56 rounded-full" style={{ border: '1px solid rgba(45,212,191,0.09)' }} />
-      <div className="spin-slow-reverse pointer-events-none absolute -left-16 -bottom-32 h-64 w-64 rounded-full" style={{ border: '1px solid rgba(129,140,248,0.09)' }} />
+      <div className="spin-slow pointer-events-none absolute -right-20 -top-24 h-56 w-56 rounded-full" style={{ border: '1px solid rgba(42,107,184,0.108)' }} />
+      <div className="spin-slow-reverse pointer-events-none absolute -left-16 -bottom-32 h-64 w-64 rounded-full" style={{ border: '1px solid rgba(154,98,56,0.09)' }} />
       <div
         className="shooting-star pointer-events-none absolute top-2 h-px w-32 rotate-[18deg]"
         style={{
-          background: 'linear-gradient(90deg, transparent, rgba(226,232,240,0.9), rgba(45,212,191,0.55), transparent)',
-          boxShadow: '0 0 18px rgba(45,212,191,0.45)',
+          background: 'linear-gradient(90deg, transparent, rgba(59,36,24,0.54), rgba(110,170,240,0.825), transparent)',
+          boxShadow: '0 0 18px rgba(110,170,240,0.675)',
         }}
       />
       <div
         className="shine-sweep pointer-events-none absolute bottom-0 left-0 h-px w-1/3"
-        style={{ background: 'linear-gradient(90deg, transparent, rgba(45,212,191,1), rgba(129,140,248,0.9), transparent)' }}
+        style={{ background: 'linear-gradient(90deg, transparent, rgba(110,170,240,1), rgba(154,98,56,0.9), transparent)' }}
       />
       <div
         className="absolute bottom-0 left-0 h-[2px] transition-[width] duration-300 ease-out"
         style={{
           width: `${scrollProgress}%`,
-          background: 'linear-gradient(90deg, #2dd4bf, #818cf8, #f472b6)',
-          boxShadow: '0 0 18px rgba(45,212,191,0.5)',
+          background: 'linear-gradient(90deg, #8EC5FF, #9A6238, #C97B63)',
+          boxShadow: '0 0 18px rgba(110,170,240,0.75)',
         }}
       />
 
@@ -101,33 +101,33 @@ export function Navigation() {
             <div
               className="lift-hover relative flex h-12 w-12 items-center justify-center overflow-hidden rounded-full text-sm font-black hover:scale-110 hover:-rotate-6"
               style={{
-                background: 'radial-gradient(circle at 35% 25%, rgba(255,255,255,0.18), transparent 22%), linear-gradient(135deg, rgba(45,212,191,0.23), rgba(129,140,248,0.15))',
-                border: '1px solid rgba(45,212,191,0.5)',
-                color: '#2dd4bf',
+                background: 'radial-gradient(circle at 35% 25%, rgba(255,255,255,0.18), transparent 22%), linear-gradient(135deg, rgba(110,170,240,0.345), rgba(154,98,56,0.15))',
+                border: '1px solid rgba(42,107,184,0.6)',
+                color: '#2A6BB8',
                 letterSpacing: '0.05em',
-                boxShadow: '0 0 28px rgba(45,212,191,0.16)',
+                boxShadow: '0 0 28px rgba(110,170,240,0.24)',
               }}
             >
               <span
                 className="spin-slow absolute h-[180%] w-[180%]"
-                style={{ background: 'conic-gradient(from 0deg, transparent, rgba(45,212,191,0.7), transparent, rgba(129,140,248,0.5), transparent)' }}
+                style={{ background: 'conic-gradient(from 0deg, transparent, rgba(110,170,240,1), transparent, rgba(154,98,56,0.5), transparent)' }}
               />
-              <span className="absolute inset-[2px] rounded-full" style={{ background: '#05070c' }} />
+              <span className="absolute inset-[2px] rounded-full" style={{ background: '#F2E8DA' }} />
               <span
                 className="spin-slow absolute h-[72%] w-[130%] rounded-full"
-                style={{ border: '1px solid rgba(45,212,191,0.36)', rotate: '-22deg' }}
+                style={{ border: '1px solid rgba(42,107,184,0.432)', rotate: '-22deg' }}
               />
               <span className="relative z-10">IE</span>
             </div>
 
             <div className="hidden sm:block">
               <span
-                className="block text-sm font-bold uppercase tracking-[0.22em] transition-colors duration-200 group-hover:text-[#2dd4bf]"
-                style={{ color: '#e2e8f0' }}
+                className="block text-sm font-bold uppercase tracking-[0.22em] transition-colors duration-200 group-hover:text-[#2A6BB8]"
+                style={{ color: '#3B2418' }}
               >
                 Imad Elmiri
               </span>
-              <span className="pulse-soft flex items-center gap-1.5 text-[10px] uppercase tracking-[0.32em]" style={{ color: '#52647d' }}>
+              <span className="pulse-soft flex items-center gap-1.5 text-[10px] uppercase tracking-[0.32em]" style={{ color: '#8F7566' }}>
                 <Orbit size={10} />
                 Dev portfolio
               </span>
@@ -138,9 +138,9 @@ export function Navigation() {
           <div
             className="hidden items-center gap-2 rounded-full px-2 py-2 md:flex"
             style={{
-              background: 'linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.025))',
-              border: '1px solid rgba(255,255,255,0.075)',
-              boxShadow: 'inset 0 1px 0 rgba(255,255,255,0.05), 0 18px 45px rgba(0,0,0,0.18)',
+              background: 'linear-gradient(135deg, rgba(255,255,255,0.55), rgba(255,255,255,0.55))',
+              border: '1px solid rgba(59,36,24,0.14)',
+              boxShadow: 'inset 0 1px 0 rgba(255,255,255,0.55), 0 18px 45px rgba(59,36,24,0.099)',
             }}
           >
             {navLinks.map((link) => {
@@ -152,22 +152,22 @@ export function Navigation() {
                   href={link.href}
                   className="group relative overflow-hidden rounded-full px-4 py-2 text-[11px] font-bold uppercase tracking-[0.18em] transition-all duration-300"
                   style={{
-                    color: isActive ? '#05070c' : '#7f91ad',
-                    background: isActive ? 'linear-gradient(135deg, #2dd4bf 0%, #5eead4 52%, #818cf8 130%)' : 'transparent',
-                    boxShadow: isActive ? '0 9px 32px rgba(45,212,191,0.32)' : 'none',
+                    color: isActive ? '#F2E8DA' : '#7A5C4B',
+                    background: isActive ? 'linear-gradient(135deg, #8EC5FF 0%, #5BA3F0 52%, #9A6238 130%)' : 'transparent',
+                    boxShadow: isActive ? '0 9px 32px rgba(110,170,240,0.48)' : 'none',
                   }}
                 >
                   {!isActive && (
                     <span
                       className="absolute inset-0 rounded-full opacity-0 transition-opacity duration-300 group-hover:opacity-100"
-                      style={{ background: 'radial-gradient(circle at 50% 50%, rgba(45,212,191,0.14), transparent 70%)' }}
+                      style={{ background: 'radial-gradient(circle at 50% 50%, rgba(110,170,240,0.21), transparent 70%)' }}
                     />
                   )}
                   <span
                     className="absolute bottom-1 left-1/2 h-px w-0 -translate-x-1/2 transition-all duration-300 group-hover:w-[55%]"
-                    style={{ background: '#2dd4bf' }}
+                    style={{ background: '#8EC5FF' }}
                   />
-                  <span className="relative z-10 transition-colors duration-300 group-hover:text-[#2dd4bf]" style={{ color: isActive ? '#05070c' : undefined }}>
+                  <span className="relative z-10 transition-colors duration-300 group-hover:text-[#2A6BB8]" style={{ color: isActive ? '#F2E8DA' : undefined }}>
                     {link.label}
                   </span>
                 </a>
@@ -181,9 +181,9 @@ export function Navigation() {
               href="#contact"
               className="shine-on-hover lift-hover group flex items-center gap-2 rounded-full px-5 py-2.5 text-[11px] font-black uppercase tracking-[0.18em] hover:scale-[1.045]"
               style={{
-                color: '#05070c',
-                background: '#2dd4bf',
-                boxShadow: '0 10px 38px rgba(45,212,191,0.26)',
+                color: '#F2E8DA',
+                background: '#8EC5FF',
+                boxShadow: '0 10px 38px rgba(110,170,240,0.39)',
               }}
             >
               <span className="relative z-10 flex items-center gap-2">
@@ -199,10 +199,10 @@ export function Navigation() {
             onClick={() => setIsOpen((prev) => !prev)}
             className="lift-hover relative flex h-12 w-12 items-center justify-center overflow-hidden rounded-full md:hidden hover:scale-105 active:scale-90"
             style={{
-              color: '#2dd4bf',
-              background: 'radial-gradient(circle at 35% 25%, rgba(255,255,255,0.14), transparent 24%), rgba(45,212,191,0.08)',
-              border: '1px solid rgba(45,212,191,0.32)',
-              boxShadow: isOpen ? '0 0 35px rgba(45,212,191,0.24)' : 'none',
+              color: '#2A6BB8',
+              background: 'radial-gradient(circle at 35% 25%, rgba(255,255,255,0.14), transparent 24%), rgba(110,170,240,0.12)',
+              border: '1px solid rgba(42,107,184,0.384)',
+              boxShadow: isOpen ? '0 0 35px rgba(110,170,240,0.36)' : 'none',
             }}
             aria-label="Toggle navigation menu"
           >
@@ -221,15 +221,15 @@ export function Navigation() {
             <div
               className="mb-5 overflow-hidden rounded-[2rem] p-3"
               style={{
-                background: 'radial-gradient(circle at 10% 0%, rgba(45,212,191,0.13), transparent 38%), linear-gradient(135deg, rgba(255,255,255,0.08), rgba(255,255,255,0.025))',
-                border: '1px solid rgba(45,212,191,0.16)',
-                boxShadow: '0 24px 70px rgba(0,0,0,0.34)',
+                background: 'radial-gradient(circle at 10% 0%, rgba(110,170,240,0.195), transparent 38%), linear-gradient(135deg, rgba(255,255,255,0.55), rgba(255,255,255,0.55))',
+                border: '1px solid rgba(42,107,184,0.192)',
+                boxShadow: '0 24px 70px rgba(59,36,24,0.187)',
               }}
             >
-              <div className="mb-3 rounded-3xl px-4 py-4" style={{ background: 'rgba(5,7,12,0.48)', border: '1px solid rgba(255,255,255,0.06)' }}>
+              <div className="mb-3 rounded-3xl px-4 py-4" style={{ background: 'rgba(242,232,218,0.48)', border: '1px solid rgba(59,36,24,0.14)' }}>
                 <div className="flex items-center gap-2">
-                  <Zap size={14} style={{ color: '#2dd4bf' }} />
-                  <span className="text-[11px] font-bold uppercase tracking-[0.22em]" style={{ color: '#2dd4bf' }}>
+                  <Zap size={14} style={{ color: '#2A6BB8' }} />
+                  <span className="text-[11px] font-bold uppercase tracking-[0.22em]" style={{ color: '#2A6BB8' }}>
                     Navigation
                   </span>
                 </div>
@@ -244,8 +244,8 @@ export function Navigation() {
                     href={link.href}
                     className="group relative mb-1 flex items-center justify-between overflow-hidden rounded-2xl px-4 py-4 text-xs font-bold uppercase tracking-[0.2em] transition-all duration-300 hover:translate-x-2"
                     style={{
-                      color: isActive ? '#05070c' : '#8a9bb5',
-                      background: isActive ? 'linear-gradient(135deg, #2dd4bf, #5eead4)' : 'transparent',
+                      color: isActive ? '#F2E8DA' : '#6E5242',
+                      background: isActive ? 'linear-gradient(135deg, #8EC5FF, #5BA3F0)' : 'transparent',
                       transitionDelay: isOpen ? `${index * 40}ms` : '0ms',
                     }}
                     onClick={closeMenu}
@@ -253,7 +253,7 @@ export function Navigation() {
                     <span className="relative z-10">{link.label}</span>
                     <span
                       className={isActive ? 'pulse-soft relative z-10 h-1.5 w-1.5 rounded-full' : 'relative z-10 h-1.5 w-1.5 rounded-full opacity-45'}
-                      style={{ background: isActive ? '#05070c' : '#2dd4bf' }}
+                      style={{ background: isActive ? '#F2E8DA' : '#8EC5FF' }}
                     />
                   </a>
                 )
@@ -263,9 +263,9 @@ export function Navigation() {
                 href="#contact"
                 className="shine-on-hover mt-3 flex items-center justify-center gap-2 overflow-hidden rounded-2xl px-5 py-4 text-xs font-black uppercase tracking-[0.18em] transition-transform duration-300 hover:-translate-y-0.5"
                 style={{
-                  color: '#05070c',
-                  background: 'linear-gradient(135deg, #2dd4bf, #5eead4)',
-                  boxShadow: '0 16px 42px rgba(45,212,191,0.26)',
+                  color: '#F2E8DA',
+                  background: 'linear-gradient(135deg, #8EC5FF, #5BA3F0)',
+                  boxShadow: '0 16px 42px rgba(110,170,240,0.39)',
                 }}
                 onClick={closeMenu}
               >
