@@ -144,16 +144,7 @@ export const config = {
             "link": "https://github.com/imadelmiri12/Smart-Energy-Monitor-IoT-AI-System"
         },
         {
-            "title": "Federated Data Space",
-            "category": "Data Engineering",
-            "technologies": "Python, FastAPI, SQLite, HMAC",
-            "image": "/projects/data-space.jpg",
-            "description": "Organisations answer joint questions without sharing raw data: usage contracts, signed exchanges and Laplace noise. Coursework.",
-            "link": "https://github.com/imadelmiri12/TP-Data-Space-IASD",
-            "id": 9
-        },
-        {
-            "id": 10,
+            "id": 9,
             "title": "Heritage AI",
             "category": "Deep Learning",
             "technologies": "MobileNetV2, Flask, React",
@@ -162,7 +153,7 @@ export const config = {
             "link": "https://heritageartisanatai.vercel.app/home"
         },
         {
-            "id": 11,
+            "id": 10,
             "title": "ML Analytics Platform",
             "category": "Machine Learning",
             "technologies": "Python, Flask, Scikit-learn, Next.js",
@@ -171,7 +162,7 @@ export const config = {
             "link": "https://github.com/imadelmiri12/ml-analytics-platform"
         },
         {
-            "id": 12,
+            "id": 11,
             "title": "Red Fox Optimization for CVRP",
             "category": "Metaheuristics",
             "technologies": "Python, 2-opt, Order Crossover",
@@ -180,7 +171,7 @@ export const config = {
             "link": ""
         },
         {
-            "id": 13,
+            "id": 12,
             "title": "Bankruptcy Prediction",
             "category": "Machine Learning",
             "technologies": "Python, SVM, Gradient Boosting, SMOTE",
@@ -189,16 +180,7 @@ export const config = {
             "link": ""
         },
         {
-            "title": "Bias Detection in ML",
-            "category": "Fairness / Statistics",
-            "technologies": "Python, Scikit-learn, Statsmodels, Streamlit",
-            "image": "/projects/bias-detection.jpg",
-            "description": "Tests gender bias in income predictions with bootstrap confidence intervals and hypothesis tests.",
-            "link": "https://github.com/imadelmiri12/bias-detection-ml",
-            "id": 14
-        },
-        {
-            "id": 15,
+            "id": 13,
             "title": "Restaurant Allocation",
             "category": "Multi-Agent",
             "technologies": "Java, JADE, FIPA-ACL, Swing",
@@ -207,7 +189,7 @@ export const config = {
             "link": "https://github.com/imadelmiri12/restaurant-allocation-mas"
         },
         {
-            "id": 16,
+            "id": 14,
             "title": "Cybersecurity RAG",
             "category": "RAG / NLP",
             "technologies": "LangChain, FAISS, Sentence-BERT, Mistral",
@@ -216,7 +198,7 @@ export const config = {
             "link": "https://github.com/imadelmiri12/cybersecurity-rag-architectures"
         },
         {
-            "id": 17,
+            "id": 15,
             "title": "Incident Management",
             "category": "Full-Stack",
             "technologies": "Angular, Spring Boot, MySQL",
