@@ -49,5 +49,16 @@
         }
       ]
     }
+  ],
+  "framework": "vite",
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/api/cv",
+      "destination": "/Imad_ELMIRI.pdf",
+      "permanent": false
+    }
   ]
 }
