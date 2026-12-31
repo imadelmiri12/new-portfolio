@@ -1,0 +1,10 @@
+.chat { position: fixed; right: 24px; bottom: 90px; z-index: 9999; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
+.chat-toggle { padding: 12px 20px; border-radius: 30px; border: 1px solid #c481ff; background: #160d1f; color: #fff; cursor: pointer; box-shadow: 0 0 24px rgba(196, 129, 255, 0.45); }
+.chat-panel { width: min(330px, 85vw); background: #120d16; border: 1px solid #3a2b47; border-radius: 16px; padding: 12px; }
+.chat-log { max-height: 300px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+.chat-log p { margin: 0; padding: 8px 12px; border-radius: 12px; font-size: 14px; line-height: 1.45; }
+.chat-assistant { background: #221a2b; align-self: flex-start; }
+.chat-user { background: #5b2c83; align-self: flex-end; }
+.chat form { display: flex; gap: 6px; margin-top: 10px; }
+.chat input { flex: 1; background: #0b080c; border: 1px solid #3a2b47; border-radius: 10px; color: #fff; padding: 8px 10px; }
+.chat form button { border: 0; border-radius: 10px; background: #c481ff; color: #120d16; padding: 0 14px; cursor: pointer; }
