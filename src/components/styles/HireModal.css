@@ -1,0 +1,16 @@
+.hire-overlay { position: fixed; inset: 0; z-index: 10000; display: flex; padding: 16px; overflow-y: auto; background: rgba(5, 3, 8, 0.8); backdrop-filter: blur(8px); animation: hireFade 0.25s ease; }
+.hire-box { position: relative; margin: auto; width: min(460px, 100%); padding: 28px; border-radius: 20px; background: #120d16; border: 1px solid #3a2b47; box-shadow: 0 0 60px rgba(196, 129, 255, 0.3); animation: hireUp 0.35s ease; }
+.hire-box h3 { margin: 0 0 6px; font-size: 34px; }
+.hire-box h3 span { color: #c481ff; }
+.hire-note { margin: 0 0 8px; opacity: 0.75; font-size: 14px; }
+.hire-box form { display: flex; flex-direction: column; gap: 10px; }
+.hire-box input, .hire-box textarea { width: 100%; box-sizing: border-box; padding: 11px 13px; border-radius: 10px; border: 1px solid #3a2b47; background: #0b080c; color: #fff; font: inherit; font-size: 15px; resize: vertical; }
+.hire-box input:focus, .hire-box textarea:focus { outline: none; border-color: #c481ff; }
+.hire-box .hire-trap { position: absolute; left: -9999px; }
+.hire-box form button { padding: 12px; border: 0; border-radius: 30px; background: #c481ff; color: #120d16; font-weight: 600; cursor: pointer; }
+.hire-box form button:disabled { opacity: 0.6; }
+.hire-close { position: absolute; top: 12px; right: 16px; border: 0; background: none; color: #fff; font-size: 26px; cursor: pointer; }
+.hire-error { margin: 0; color: #ff8f8f; font-size: 14px; }
+.hire-error a { color: #c481ff; }
+@keyframes hireFade { from { opacity: 0; } }
+@keyframes hireUp { from { opacity: 0; transform: translateY(30px); } }

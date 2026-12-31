@@ -65,3 +65,4 @@
     padding: 12px 28px;
   }
 }
+.cta-section button.cta-btn { font: inherit; cursor: pointer; }
