@@ -40,6 +40,7 @@ const MainContainer = () => {
       <div className="container-main">
         <Landing />
         <About />
+        {window.innerWidth <= 1024 && <Avatar variant="desk" />}
         <WhatIDo />
         <Career />
         <Work />

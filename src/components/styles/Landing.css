@@ -1,7 +1,4 @@
 /* Mobile Photo - hidden by default, shown only on mobile */
-.mobile-photo {
-  display: none;
-}
 
 /* Remove mobile photo and ensure 3D character is always hidden on mobile */
 @media only screen and (max-width: 768px) {
@@ -124,28 +121,7 @@
   }
 
   /* Show mobile photo */
-  .mobile-photo {
-    display: block;
-    position: relative !important;
-    width: 100%;
-    max-width: 380px;
-    margin: 0 auto;
-    z-index: 1;
-    order: 2;
-    /* Second: Photo */
-    /* Add fade mask to bottom */
-    -webkit-mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
-    mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
-    pointer-events: none;
-    transform: none !important;
-  }
 
-  .mobile-photo img {
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-    filter: drop-shadow(0 0 40px rgba(194, 164, 255, 0.4));
-  }
 }
 
 .landing-section {
@@ -553,27 +529,14 @@ h2.landing-info-h2 {
   }
 }
 /* Photo in a glowing ring (replaces the 3D character) */
-.mobile-photo { display: block; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
-  width: min(360px, 34vw); aspect-ratio: 1; border-radius: 50%; padding: 4px;
-  animation: photoFloat 6s ease-in-out infinite; }
-.mobile-photo::before { content: ""; position: absolute; inset: 0; border-radius: 50%; z-index: -1;
-  background: conic-gradient(#fb8dff, #5400ff, transparent, #c481ff, #fb8dff); filter: blur(18px);
-  animation: loadingCircle2Spin 6s linear infinite; }
-.mobile-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; border-radius: 50%; }
 @keyframes loadingCircle2Spin { to { transform: rotate(360deg); } }
 @keyframes photoFloat { 50% { transform: translate(-50%, -53%); } }
 @media only screen and (max-width: 1024px) {
-  .mobile-photo { width: min(280px, 70vw); }
 }
 @media only screen and (max-width: 768px) {
-  .mobile-photo { position: relative !important; left: auto; top: auto; animation: none;
-    width: min(260px, 70vw); -webkit-mask-image: none; mask-image: none; }
 }
 @media only screen and (min-width: 769px) and (max-width: 1024px) {
-  .mobile-photo { top: 45%; }
 }
-.mobile-photo { height: auto; }
-.mobile-photo img { aspect-ratio: 1; height: auto; object-fit: cover; }
 @media only screen and (min-width: 769px) and (max-width: 1024px) {
   .landing-info { right: auto; left: 0; width: 100%; transform: none; text-align: center; }
   .landing-info h2, h2.landing-info-h2 { width: 100%; justify-content: center; margin-left: 0; }
@@ -587,9 +550,25 @@ h2.landing-info-h2 {
 /* 3D avatar: desktop only, smaller screens keep the photo */
 .avatar-3d { display: none; }
 @media only screen and (min-width: 1025px) {
-  .mobile-photo { display: none; }
   .avatar-3d { display: block; position: fixed; left: 50%; bottom: 0; transform: translateX(-50%);
     width: 100vw; height: 100vh; z-index: 11; pointer-events: none; }
   .avatar-3d::before { content: ""; position: absolute; left: 50%; top: 58%; width: 34vw; height: 34vw;
     transform: translate(-50%, -30%); border-radius: 50%; background: #b14dff; opacity: 0.35; filter: blur(90px); z-index: -1; }
+}
+
+/* Phones and tablets: the avatar sits inside the page */
+.avatar-inline { width: 100%; max-width: 560px; margin: 0 auto; pointer-events: none; }
+.avatar-inline canvas { display: block; }
+.avatar-hero { height: 52vh; order: 2;
+  background: radial-gradient(circle at 50% 45%, rgba(177, 77, 255, 0.38), transparent 62%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 82%, transparent); mask-image: linear-gradient(to bottom, #000 82%, transparent); }
+.avatar-desk { height: 62vh; background: radial-gradient(circle at 50% 55%, rgba(177, 77, 255, 0.3), transparent 62%); }
+@media only screen and (min-width: 769px) and (max-width: 1024px) {
+  .avatar-hero { position: absolute; left: 50%; top: 16%; transform: translateX(-50%); height: 62vh; }
+}
+@media only screen and (max-width: 768px) {
+  .header ul { flex-direction: row !important; gap: 14px !important; }
+  .resume-button { transform: none !important; right: auto !important; left: 0; bottom: 18px !important;
+    padding: 8px 14px; border-radius: 20px; background: rgba(18, 13, 22, 0.9); border: 1px solid #3a2b47; color: #fff !important; }
+  .chat { right: 16px !important; bottom: 14px !important; }
 }

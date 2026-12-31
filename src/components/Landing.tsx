@@ -1,6 +1,7 @@
 import { PropsWithChildren } from "react";
 import "./styles/Landing.css";
 import { config } from "../config";
+import Avatar from "./Avatar";
 
 const Landing = ({ children }: PropsWithChildren) => {
   const nameParts = config.developer.fullName.split(" ");
@@ -30,15 +31,7 @@ const Landing = ({ children }: PropsWithChildren) => {
             </h2>
           </div>
           
-          <div className="mobile-photo">
-            <img
-              src="/images/profile.jpg"
-              alt={config.developer.fullName}
-              loading="eager"
-              
-              decoding="async"
-            />
-          </div>
+          {window.innerWidth <= 1024 && <Avatar variant="hero" />}
         </div>
         {children}
       </div>
